@@ -1,0 +1,17 @@
+# arquivos do sistema
+desktop.ini
+
+# cache do python
+__pycache__/
+*.pyc
+
+# ambiente virtual
+venv/
+.env
+
+# arquivos de IDE
+.vscode/
+.idea/
+
+# logs
+*.log
